@@ -1,0 +1,42 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\hp\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.7.0
+2 info using node@v22.23.2
+3 silly config load:file:C:\Users\hp\AppData\Roaming\npm\node_modules\npm\npmrc
+4 warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+5 silly config load:file:E:\bytkit\.npmrc
+6 silly config load:file:C:\Users\hp\.npmrc
+7 silly config load:file:C:\Users\hp\AppData\Roaming\npm\etc\npmrc
+8 verbose title npm pack
+9 verbose argv "pack" "--dry-run" "--cache" "E:\\bytkit\\.npm-cache"
+10 verbose logfile logs-max:10 dir:E:\bytkit\.npm-cache\_logs\2026-12-19T13_50_09_911Z-
+11 verbose logfile E:\bytkit\.npm-cache\_logs\2026-12-19T13_50_09_911Z-debug-0.log
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+14 notice
+15 notice 📦  bytkit@0.1.0
+16 notice Tarball Contents
+17 notice 1.1kB LICENSE
+17 notice 2.4kB README.md
+17 notice 3.5kB dist/cli.js
+17 notice 1.7kB dist/project.js
+17 notice 1.2kB dist/rules/deploy.js
+17 notice 1.6kB dist/rules/env.js
+17 notice 1.0kB dist/rules/scripts.js
+17 notice 396B dist/types.js
+17 notice 661B package.json
+18 notice Tarball Details
+19 notice name: bytkit
+20 notice version: 0.1.0
+21 notice filename: bytkit-0.1.0.tgz
+22 notice package size: 5.5 kB
+23 notice unpacked size: 13.5 kB
+24 notice shasum: 11ffc75fa39f107616b1871e7aa54d74365c30d3
+25 notice integrity: sha512-CWC3Rl3yzrwXv[...]NRmyIU3L3LOxw==
+26 notice total files: 9
+27 notice
+28 verbose cwd E:\bytkit
+29 verbose os Windows_NT 10.0.19045
+30 verbose node v22.23.2
+31 verbose npm  v11.7.0
+32 verbose exit 0
+33 info ok

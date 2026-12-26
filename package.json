@@ -3,8 +3,15 @@
   "version": "0.1.0",
   "description": "Clear project checks before you ship.",
   "type": "module",
-  "bin": { "bytkit": "./dist/cli.js" },
-  "files": ["dist", "assets", "README.md", "LICENSE"],
+  "bin": {
+    "bytkit": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "node scripts/build.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
@@ -12,7 +19,9 @@
     "check": "node dist/cli.js check",
     "prepack": "npm run build"
   },
-  "engines": { "node": ">=22.13" },
+  "engines": {
+    "node": ">=22.13"
+  },
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.9.0"
@@ -26,5 +35,10 @@
   "bugs": {
     "url": "https://github.com/bytcraftdev/bytkit/issues"
   },
-  "keywords": ["cli", "developer-tools", "project-check", "typescript"]
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "project-check",
+    "typescript"
+  ]
 }
